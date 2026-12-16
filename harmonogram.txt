@@ -9,13 +9,17 @@ Kacper:
 Paweł:
 -Zaczął pracę nad funkcjonalnością jego podstrony: "Kod morse'a"
 
-
-
-
-Zapis 2(16.12.2026):
+Zapis 2 (16.12.2026):
 -Kacper Kowalewski
 -Paweł Skowroński
--Ivan Dzemianchuk
+-Ivan Dziemianczuk
 
-Ivan Dzemianchuk:
--Dokończył pdf z informacjami o projekcie i ustalił końcowe szczegóły
+Kacper:
+-Kończy pracę nad index.html
+
+Paweł:
+-Pracuje nad algorytmem rozszyfrowywania
+
+Ivan:
+-Wykonuje PDF jako lider
+-Zaczyna pracę nad algorytmem kodowania heksadecymalnego
