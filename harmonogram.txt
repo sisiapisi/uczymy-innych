@@ -1,0 +1,10 @@
+Zapis 1 (15.12.2026):
+-Kacper Kowalewski
+-Paweł Skowroński
+
+Kacper:
+-Wynkonał względny design strony głownej
+-Zaczął prace nad wykonywaniem strony głownej
+
+Paweł:
+-Zaczął pracę nad funkcjonalnością jego podstrony: "Kod morse'a"

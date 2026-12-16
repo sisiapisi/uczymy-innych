@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Quantico';
+}
+body{
+    height: 100vh;
+    width: 100vw;
+}
+header{
+    text-align: center;
+    height: 15%;
+    background-color: rgb(48,132,197);
+}
+
+header > p{
+    font-size: 10vh;
+}
+
+main{
+    display: flex;
+    flex-direction: row;
+    height: 70%;
+    width: 100vw;
+}
+.podstrony{
+    width: 20%;
+    height: 100%;
+    background-color:rgb(71,179,215);
+}
+.historia_zastosowanie{
+    height: 100%;
+    width: 80%;
+}
+
+/* Czcionka */
+.quantico-regular {
+    font-family: "Quantico", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
+  .quantico-bold {
+    font-family: "Quantico", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+  }
+  
+  .quantico-regular-italic {
+    font-family: "Quantico", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+  }
+  
+  .quantico-bold-italic {
+    font-family: "Quantico", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+  }
+  
+/* Czcionka */
