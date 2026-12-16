@@ -8,3 +8,14 @@ Kacper:
 
 Paweł:
 -Zaczął pracę nad funkcjonalnością jego podstrony: "Kod morse'a"
+
+
+
+
+Zapis 2(16.12.2026):
+-Kacper Kowalewski
+-Paweł Skowroński
+-Ivan Dzemianchuk
+
+Ivan Dzemianchuk:
+-Dokończył pdf z informacjami o projekcie i ustalił końcowe szczegóły
