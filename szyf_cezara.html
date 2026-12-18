@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+
+<script>
+function szyfrCezara(tekst, przesuniecie) {
+    let wynik = "";
+
+    for (let i = 0; i < tekst.length; i++) {
+        const kod = tekst.charCodeAt(i);
+
+        if (kod >= 65 && kod <= 90) {
+            wynik += String.fromCharCode(
+                ((kod - 65 + przesuniecie) % 26 + 26) % 26 + 65
+            );
+        }
+        else if (kod >= 97 && kod <= 122) {
+            wynik += String.fromCharCode(
+                ((kod - 97 + przesuniecie) % 26 + 26) % 26 + 97
+            );
+        }
+        else {
+            wynik += tekst[i];
+        }
+    }
+
+    return wynik;
+}
+
+console.log(szyfrCezara("ala ma kota", 3));
+
+  console.log(szyfrCezara("ala ma kota",3));
+
+
+</script>
+</body>
+</html>
