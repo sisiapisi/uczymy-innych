@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=s, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <p>Wybierz tryb tłumaczenia:</p> 
+    
+    <label for="kodowanie">Koduj Morse'a</label>
+    <input type="radio" name="tryb" id="kodowanie" checked onchange="zmiana()">
+    <label for="odszyfrowanie">Odszyfruj Morse'a</label>
+    <input type="radio" name="tryb" id="odszyfrowanie" onchange="zmiana()" >
+    
+    <div class="parent">
+        <div class="block">
+            <textarea name="tekstNormalny" id="tekstNormalny">
+
+            </textarea>
+        </div>
+        <div class="block">
+            <textarea name="tekstMorsea" id="tekstMorsea" disabled></textarea>
+        </div>
+    
+    </div>
+    <button id="btn" onclick="zmienTekst()" heigth="100px">Koduj</button>
+</body>
+<script src="script.js"></script>
+</html>
