@@ -23,3 +23,12 @@ Paweł:
 Ivan:
 -Wykonuje PDF jako lider
 -Zaczyna pracę nad algorytmem kodowania heksadecymalnego
+
+
+
+
+ Paweł:
+-skończył pracę nad algorytmem rozszyfrowywania
+
+Ivan:
+-pracuje nad algorytmem rozszyfrowywania
